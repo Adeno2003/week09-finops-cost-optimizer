@@ -88,6 +88,6 @@ The assignment Markdown was attached to that prompt and supplied the workload ex
 
 ## QA test summary
 
-The [browser QA page](https://adeno2003.github.io/week09-finops-cost-optimizer/qa.html) exercises the bill-of-materials sum, each switch, their combined savings, the reset, edge cases, desktop and mobile layout, and asset status checks. The dashboard Console can be inspected independently during the recorded demo.
+The [browser QA page](https://adeno2003.github.io/week09-finops-cost-optimizer/qa.html) exercises the bill-of-materials sum, each switch, their combined savings, the reset, edge cases, desktop and mobile layout, and asset status checks. All seven browser checks passed on the deployed site, including 1920 × 1080, 390 × 844, and 320 × 844 viewports. Dashboard assets returned HTTP 200, and browser inspection showed no app-origin console errors or warnings. The browser extension emitted its own diagnostic messages. Repeat the Console and Network inspection in the recording.
 
 See [the QA and recording guide](DEMO.md) for verification results and the timed walkthrough.
