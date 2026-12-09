@@ -42,5 +42,5 @@ function render() {
 
 form.addEventListener('input', render);
 form.addEventListener('change', render);
-form.addEventListener('reset', () => queueMicrotask(render));
+form.addEventListener('reset', () => setTimeout(render, 0));
 render();
