@@ -38,7 +38,7 @@ export function estimate(input = defaults, options = {}) {
     ['S3 Standard PUT requests', putMillions * 5],
     ['S3 GET requests', getMillions * (options.lifecycle ? 0.95 * 0.4 + 0.05 * 1 : 0.4)],
     ['S3 Standard-IA retrieval', options.lifecycle ? traffic * 0.05 * 0.01 : 0],
-    ['S3 lifecycle transitions', options.lifecycle ? 500 * 0.01 : 0],
+    ['S3 lifecycle transitions', options.lifecycle ? 500_000 / 1000 * 0.01 : 0],
   ].map(([name, dollars]) => [name, round(dollars)]);
   return { rows, total: rows.reduce((sum, [, cents]) => sum + cents, 0) };
 }
