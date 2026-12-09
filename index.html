@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f5ef">
+<title>AWS Cost Optimizer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<p class="region">AWS · US East (N. Virginia) · USD</p>
+<h1>Cloud Cost Optimizer</h1>
+<p>Compare monthly AWS costs for a media application across two Availability Zones.</p>
+</header>
+<section class="metrics" aria-label="Monthly cost summary" aria-live="polite">
+<div>Baseline<strong id="baseline"></strong></div>
+<div>Optimized<strong id="optimized"></strong></div>
+<div class="savings">Monthly savings<strong id="savings"></strong><span id="percent"></span></div>
+</section>
+<div class="workspace">
+<section class="controls" aria-labelledby="scenario">
+<h2 id="scenario">Configure scenario</h2>
+<form id="controls">
+<label>Internet transfer out (GB/month)<input id="traffic" type="number" step="1"></label>
+<label>API requests per month<input id="requests" type="number" step="1"></label>
+<label>Daily active users<input id="users" type="number" step="1"></label>
+<fieldset><legend>Optimization levers</legend><div id="levers"></div></fieldset>
+<button type="reset">Reset scenario</button>
+</form>
+</section>
+<section aria-labelledby="comparison">
+<h2 id="comparison">Monthly comparison</h2>
+<div id="chart" class="chart"></div>
+<h3>Unit economics</h3>
+<table><thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Optimized</th></tr></thead><tbody id="units"></tbody></table>
+<h3>Infrastructure breakdown</h3>
+<table><thead><tr><th scope="col">Line item</th><th scope="col">Baseline</th><th scope="col">Optimized</th></tr></thead><tbody id="breakdown"></tbody></table>
+</section>
+</div>
+<footer>Estimates use a 730-hour month. Demand changes both scenarios. <a href="https://github.com/Adeno2003/week09-finops-cost-optimizer#pricing-audit">Pricing audit and assumptions</a></footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
